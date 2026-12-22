@@ -1,5 +1,7 @@
 # macOS Cleanup Tool 🧹
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 **All-in-one macOS system cleaning, optimization, and maintenance tool.**
 
 A comprehensive Python GUI application that helps you free up disk space, remove junk files, clear caches, and optimize your Mac's performance with an easy-to-use interface.
